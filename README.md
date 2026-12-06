@@ -1,1 +1,1 @@
-# Sistema-de-Gest-o-Educacional
+# Sistema-de-Gestão-Educacional
