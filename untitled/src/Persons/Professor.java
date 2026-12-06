@@ -4,8 +4,10 @@ public class Professor {
 
     private String nome;
     private String especialiade;
-    private int registro;
+    private String registro;
 
+    public Professor(String nome, String especialiade, String registro) {
+    }
 
 
     public String getNome() {
@@ -24,11 +26,11 @@ public class Professor {
         this.especialiade = especialiade;
     }
 
-    public int getRegistro() {
+    public String getRegistro() {
         return registro;
     }
 
-    public void setRegistro(int registro) {
+    public void setRegistro(String registro) {
         this.registro = registro;
     }
 }

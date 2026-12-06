@@ -1,8 +1,13 @@
+package Persons;
+
 public class Curso {
 
     private String nome;
-    private int codigo;
+    private String codigo;
     private int cargaHoraria;
+
+    public Curso(String nome, String codigo, int cargaHoraria) {
+    }
 
     public String getNome() {
         return nome;
@@ -12,11 +17,11 @@ public class Curso {
         this.nome = nome;
     }
 
-    public int getCodigo() {
+    public String getCodigo() {
         return codigo;
     }
 
-    public void setCodigo(int codigo) {
+    public void setCodigo(String codigo) {
         this.codigo = codigo;
     }
 

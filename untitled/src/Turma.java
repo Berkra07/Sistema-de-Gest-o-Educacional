@@ -1,4 +1,5 @@
 import Persons.Aluno;
+import Persons.Curso;
 import Persons.Professor;
 
 import java.util.ArrayList;
@@ -8,9 +9,9 @@ public class Turma {
     private String codigo;
     private Professor professor;
     private Curso curso;
-    private List<Aluno> listaAlunos;
+    private List<Aluno> listaAlunos = new ArrayList<>();
 
-    public Turma(List<Aluno> listaAlunos, Curso curso, Professor professor, String codigo) {
+    public Turma(String codigo,Professor professor, Curso curso ) {
         if (codigo == null || codigo.isBlank()){
             throw new IllegalArgumentException("Codigo da turma é obrigatorio");
         }
@@ -18,12 +19,11 @@ public class Turma {
         this.codigo = codigo;
         this.professor = professor;
         this.curso = curso;
-        this.listaAlunos = new ArrayList<>();
     }
 
     public void adicionarAluno(Aluno aluno) {
         if (aluno != null) {
-            listaAlunos.add(aluno);
+            this.listaAlunos.add(aluno);
         }
     }
 
@@ -58,4 +58,5 @@ public class Turma {
     public void setListaAlunos(List<Aluno> listaAlunos) {
         this.listaAlunos = listaAlunos;
     }
+    
 }

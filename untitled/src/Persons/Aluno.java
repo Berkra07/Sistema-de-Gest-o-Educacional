@@ -2,8 +2,12 @@ package Persons;
 
 public class Aluno {
     private String nome;
-    private int matricula;
-    private String curso;
+    private String matricula;
+    private Curso curso;
+
+    public Aluno(String nome, String number, Curso curso) {
+    }
+
 
     public String getNome() {
         return nome;
@@ -13,19 +17,19 @@ public class Aluno {
         this.nome = nome;
     }
 
-    public int getMatricula() {
+    public String getMatricula() {
         return matricula;
     }
 
-    public void setMatricula(int matricula) {
+    public void setMatricula(String matricula) {
         this.matricula = matricula;
     }
 
-    public String getCurso() {
+    public Curso getCurso() {
         return curso;
     }
 
-    public void setCurso(String curso) {
+    public void setCurso(Curso curso) {
         this.curso = curso;
     }
 }
