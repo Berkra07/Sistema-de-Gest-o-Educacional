@@ -1,8 +1,12 @@
+package Persons;
+
 public class Professor {
 
     private String nome;
     private String especialiade;
     private int registro;
+
+
 
     public String getNome() {
         return nome;
